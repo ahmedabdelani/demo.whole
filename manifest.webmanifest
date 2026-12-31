@@ -1,0 +1,12 @@
+{
+  "name": "WHOLE",
+  "short_name": "WHOLE",
+  "description": "درّب جسمك. درّب عقلك. تطوّر كل يوم.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf6ee",
+  "theme_color": "#2c4a3b",
+  "icons": [
+    { "src": "assets/icons/mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
